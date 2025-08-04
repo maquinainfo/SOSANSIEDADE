@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOS Anxiety - Regain Control in Minutes (International Version)</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- AOS (Animate on Scroll) CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* slate-50 */
+        }
+        .cta-button {
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(74, 222, 128, 0.25);
+        }
+        .bonus-card {
+            background-color: #1f2937; /* gray-800 */
+            border: 1px solid #4b5563; /* gray-600 */
+            transition: all 0.3s ease;
+            box-shadow: 0 0 15px rgba(250, 204, 21, 0.0);
+        }
+        .bonus-card:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 0 25px rgba(250, 204, 21, 0.5); /* yellow-400 glow */
+            border-color: #facc15; /* yellow-400 */
+        }
+        .hero-section {
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-bg-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3e%3cg fill='rgba(13, 148, 136, 0.06)'%3e%3ccircle cx='40' cy='40' r='1.5'/%3e%3ccircle cx='10' cy='10' r='1'/%3e%3ccircle cx='70' cy='70' r='1'/%3e%3ccircle cx='10' cy='70' r='1'/%3e%3ccircle cx='70' cy='10' r='1'/%3e%3c/g%3e%3cpath d='M10 10l30 30l-30 30l30-30l30 30l-30-30l30-30l-30 30z' stroke-width='0.5' stroke='rgba(13, 148, 136, 0.06)' fill='none'/%3e%3c/svg%3e");
+            background-repeat: repeat;
+            opacity: 0.6;
+            z-index: 0;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7);
+            }
+            70% {
+                transform: scale(1.05);
+                box-shadow: 0 0 0 15px rgba(74, 222, 128, 0);
+            }
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(74, 222, 128, 0);
+            }
+        }
+        .pulsing-button {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse-text-green {
+            0%, 100% {
+                text-shadow: 0 0 8px rgba(52, 211, 153, 0.5);
+            }
+            50% {
+                text-shadow: 0 0 16px rgba(52, 211, 153, 0.8);
+            }
+        }
+        .pulse-text-green {
+            animation: pulse-text-green 2.5s infinite;
+        }
+        @keyframes subtle-glow {
+            0%, 100% {
+                box-shadow: 0 0 15px rgba(20, 184, 166, 0.3), 0 0 5px rgba(20, 184, 166, 0.2);
+                border-color: #0d9488; /* teal-600 */
+            }
+            50% {
+                box-shadow: 0 0 25px rgba(20, 184, 166, 0.5), 0 0 10px rgba(20, 184, 166, 0.3);
+                border-color: #14b8a6; /* teal-500 */
+            }
+        }
+        .highlighted-offer {
+            animation: subtle-glow 3s infinite ease-in-out;
+        }
+        #sales-notification {
+            transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+        }
+        .video-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="text-gray-700">
+
+    <!-- Hero Section -->
+    <header class="hero-section bg-slate-50 py-20 sm:py-28">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-content container mx-auto max-w-5xl px-6 text-center">
+            <h1 data-aos="fade-down" class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 mt-4 mb-6 leading-tight">
+                <span class="text-teal-600">Anxiety SOS</span>
+                <span class="block text-3xl sm:text-4xl md:text-5xl mt-2">Your Emergency Toolkit</span>
+            </h1>
+            <p data-aos="fade-up" data-aos-delay="200" class="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto mb-10">
+                When an anxiety crisis hits, your heart races, your hands sweat, and your mind freezes—you don't have time to think. With 'Anxiety SOS,' you learn to stop this chaos in under 10 minutes and regain control of your mind.
+            </p>
+            
+            <!-- YouTube Video -->
+            <div class="max-w-3xl mx-auto my-12" data-aos="fade-up" data-aos-delay="300">
+                <div class="video-container rounded-2xl overflow-hidden shadow-2xl">
+                    <iframe loading="lazy" src="https://www.youtube.com/embed/Jyf4es9R6w4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                 <!-- Live Viewer Count -->
+                <div id="viewer-count" class="mt-4 flex items-center justify-center text-red-600 font-semibold">
+                    <svg class="w-5 h-5 mr-2 animate-pulse" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 5.555a1 1 0 011.89 0l1.265 3.8a1 1 0 00.95.69h3.99a1 1 0 01.895 1.447l-3.236 2.35a1 1 0 00-.364 1.118l1.265 3.8a1 1 0 01-1.53 1.118L10 14.35l-3.236 2.35a1 1 0 01-1.53-1.118l1.265-3.8a1 1 0 00-.364-1.118L2.9 11.492a1 1 0 01.895-1.447h3.99a1 1 0 00.95-.69L9.555 5.555z" clip-rule="evenodd"></path></svg>
+                    <span id="viewer-count-text">200 people watching now</span>
+                </div>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="400">
+                <a href="#oferta" class="cta-button pulsing-button inline-block bg-green-400 text-gray-900 font-bold text-xl py-4 px-12 rounded-xl shadow-lg">
+                    I WANT IMMEDIATE ACCESS!
+                </a>
+                <p class="mt-4 text-sm text-gray-500">Secure Purchase | Immediate Access | 30-Day Guarantee</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Accessibility Section -->
+        <section class="py-12 bg-white border-b border-slate-200">
+            <div class="container mx-auto max-w-5xl px-6" data-aos="fade-up">
+                <div class="flex flex-col md:flex-row justify-center items-center gap-6 md:gap-10 text-gray-600">
+                    <span class="font-semibold text-gray-800">Access from anywhere:</span>
+                    <div class="flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-teal-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                        </svg>
+                        <span>Mobile</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-teal-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 21a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h14zM5 7h14M5 12h14M5 17h14" />
+                        </svg>
+                        <span>Tablet</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-teal-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                        <span>Desktop</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Problem / Agitation Section -->
+        <section class="py-20 sm:py-28 bg-slate-100">
+            <div class="container mx-auto max-w-5xl px-6">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">If you're here, you've probably felt this firsthand...</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">A crisis doesn't warn you. It just takes over, hijacks your peace, and leaves you paralyzed.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="p-8 bg-white rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-800">Devastating Physical Symptoms</h3>
+                        <p class="text-gray-600">Racing heart, shortness of breath, dizziness, cold sweats, and tremors. Your body goes into high alert.</p>
+                    </div>
+                    <div class="p-8 bg-white rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-800">Frozen Mind & Looping Thoughts</h3>
+                        <p class="text-gray-600">Catastrophic thoughts, fear of dying or going crazy, and a feeling of being detached from reality.</p>
+                    </div>
+                    <div class="p-8 bg-white rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-800">Avoidance Behavior</h3>
+                        <p class="text-gray-600">The need to escape and the fear of it happening again, making you avoid places and situations.</p>
+                    </div>
+                </div>
+                <div class="text-center mt-20" data-aos="fade-up">
+                    <h3 class="text-2xl sm:text-3xl font-bold text-gray-900">This is an Invisible Crisis That Has Exploded Worldwide (According to Science)</h3>
+                    <p class="mt-8 text-lg text-gray-600 max-w-3xl mx-auto">It's not "just in your head." It's a global epidemic. The WHO estimates that 1 in 8 people worldwide suffers from it, with very high prevalence in countries like Portugal, the United States, and across Europe. According to a scientific study published in the respected journal <strong class="text-gray-800">The Lancet</strong>, the number of anxiety cases skyrocketed globally after the pandemic.</p>
+                    <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">This global research analyzed data from 204 countries and revealed a frightening increase in anxiety levels.</p>
+                    <div class="mt-8">
+                         <img fetchpriority="high" width="896" height="504" src="https://i.postimg.cc/CxZTd18d/wefcwcw.jpg" alt="Graph showing the global increase in anxiety cases" class="mx-auto rounded-2xl shadow-xl w-full max-w-3xl border border-gray-200" onerror="this.onerror=null;this.src='https://placehold.co/800x450/f1f5f9/475569?text=Graph+Unavailable';">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transition Section -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto max-w-3xl px-6 text-center" data-aos="zoom-in">
+                <h2 class="text-3xl font-bold text-gray-900">But what do these numbers mean for <span class="text-teal-600">YOU</span>?</h2>
+                <p class="mt-6 text-xl text-gray-600">Behind the statistics, there's a person. Someone who feels their heart race and their mind freeze. The good news is that while the problem is global, the solution for your crisis can be in the palm of your hand. And it's simpler than you think.</p>
+                <img loading="lazy" width="672" height="378" src="https://i.postimg.cc/KYRQRw4x/20250703-1712-Transi-o-Emocional-Feminina-simple-compose-01jz8yncgees3rphnsaxqeaxr8.png" alt="Visualization of a woman finding calm" class="mx-auto mt-12 rounded-2xl shadow-xl w-full max-w-2xl" onerror="this.onerror=null;this.src='https://placehold.co/600x400/f1f5f9/475569?text=Image+Preview';">
+            </div>
+        </section>
+
+        <!-- Solution Section -->
+        <section class="py-20 sm:py-28 bg-slate-50">
+            <div class="container mx-auto max-w-5xl px-6">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Imagine having an Emotional First Aid toolkit in the palm of your hand</h2>
+                    <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto"><strong class="text-teal-600">Anxiety SOS</strong> is not a theoretical course. It's a practical guide with science-based techniques for you to use <strong class="text-teal-600">RIGHT IN THE MOMENT OF CRISIS</strong> and have the power to manage the storm.</p>
+                    <div class="mt-12">
+                        <img loading="lazy" width="896" height="504" src="https://i.postimg.cc/28mpJ2bw/Design-sem-nome-30.png" alt="Abstract image of a calm brain" class="mx-auto rounded-2xl shadow-xl w-full max-w-3xl" onerror="this.onerror=null;this.src='https://placehold.co/800x450/f1f5f9/475569?text=Image+Unavailable';">
+                    </div>
+                </div>
+                 <div class="bg-white p-8 sm:p-12 rounded-2xl shadow-xl border border-gray-200" data-aos="fade-up" data-aos-delay="200">
+                    <div class="grid md:grid-cols-2 gap-10">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 bg-slate-100 p-3 rounded-full mr-4 shadow-md">
+                               <svg class="h-7 w-7 text-teal-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-800">Immediate Action for Quick Relief</h3>
+                                <p class="mt-1 text-gray-600">Learn what to do in the first seconds of a crisis to calm your nervous system.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 bg-slate-100 p-3 rounded-full mr-4 shadow-md">
+                                <svg class="h-7 w-7 text-teal-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-800">Long-Term Resilience Building</h3>
+                                <p class="mt-1 text-gray-600">Adopt strategies to strengthen your mind and reduce the frequency of future crises.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- For Whom Section -->
+        <section class="py-20 sm:py-28 bg-white">
+            <div class="container mx-auto max-w-5xl px-6">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Who is Anxiety SOS for?</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                    <div class="bg-slate-50 p-6 rounded-xl border border-gray-200 text-center" data-aos="fade-right">
+                        <p class="text-lg text-gray-600">If you've ever felt like your mind was out of control…</p>
+                    </div>
+                    <div class="bg-slate-50 p-6 rounded-xl border border-gray-200 text-center" data-aos="fade-up" data-aos-delay="150">
+                        <p class="text-lg text-gray-600">If your heart has suddenly raced, your hands sweated, and you couldn't breathe…</p>
+                    </div>
+                    <div class="bg-slate-50 p-6 rounded-xl border border-gray-200 text-center" data-aos="fade-left" data-aos-delay="300">
+                        <p class="text-lg text-gray-600">If you've ever wished you could just "turn off" anxiety...</p>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-100 p-8 sm:p-12 rounded-2xl shadow-xl border border-gray-200 text-center" data-aos="zoom-in-up">
+                    <p class="text-2xl font-bold mb-8"><span class="text-green-500 pulse-text-green">Anxiety SOS was made for you.</span></p>
+                    <p class="text-lg text-gray-600 mb-2">It's not just for those with a clinical diagnosis.</p>
+                    <p class="text-lg text-gray-600 mb-8">It's for anyone who:</p>
+
+                    <div class="grid sm:grid-cols-2 gap-6 text-left max-w-2xl mx-auto">
+                        <div class="flex items-center bg-white p-4 rounded-lg border border-gray-200">
+                            <svg class="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                            <span>Feels overwhelmed in daily life</span>
+                        </div>
+                        <div class="flex items-center bg-white p-4 rounded-lg border border-gray-200">
+                            <svg class="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                            <span>Gets nervous in social or work situations</span>
+                        </div>
+                        <div class="flex items-center bg-white p-4 rounded-lg border border-gray-200">
+                            <svg class="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                            <span>Faces panic attacks or racing thoughts</span>
+                        </div>
+                        <div class="flex items-center bg-white p-4 rounded-lg border border-gray-200">
+                            <svg class="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                            <span>Struggles to calm down when stress hits hard</span>
+                        </div>
+                    </div>
+
+                    <p class="mt-10 text-lg text-gray-700 max-w-3xl mx-auto">Whether it's a passing wave of anxiety or an intense panic attack, this kit gives you the power to break free—fast. No judgments. No complicated steps. <br> <strong class="text-gray-800">Just practical tools for you to reclaim your peace—wherever and whenever you need it.</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="py-20 sm:py-28 bg-slate-100">
+            <div class="container mx-auto max-w-6xl px-6">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">What those who have regained control say</h2>
+                    <p class="mt-4 text-lg text-gray-600">Real stories from people who found a path to calm.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-white p-8 rounded-xl border border-gray-200 flex flex-col shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                        <p class="text-gray-600 italic flex-grow">"I thought I was going to die during my first panic attack. Anxiety SOS gave me the tools to understand what was happening and, most importantly, what to do."</p>
+                        <div class="mt-6 flex items-center">
+                            <img loading="lazy" width="48" height="48" class="h-12 w-12 rounded-full object-cover" src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Photo of Sophia C.">
+                            <div class="ml-4">
+                                <p class="font-bold text-gray-800">Sophia C.</p>
+                                <p class="text-sm text-gray-500">Lisbon, Portugal</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="bg-white p-8 rounded-xl border border-gray-200 flex flex-col shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                        <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                        <p class="text-gray-600 italic flex-grow">"Finally, a resource that gets straight to the point. The SOS35 technique for anchoring the mind is incredible for breaking out of the loop of bad thoughts. I live abroad and this helped me a lot."</p>
+                        <div class="mt-6 flex items-center">
+                            <img loading="lazy" width="48" height="48" class="h-12 w-12 rounded-full object-cover" src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Photo of Luke G.">
+                            <div class="ml-4">
+                                <p class="font-bold text-gray-800">Luke G.</p>
+                                <p class="text-sm text-gray-500">Boston, USA</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="bg-white p-8 rounded-xl border border-gray-200 flex flex-col shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                        <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                        <p class="text-gray-600 italic flex-grow">"The resilience module was a game-changer for me. Understanding the connection between anxiety, sleep, and my habits made me realize I had more control than I thought. Highly recommend!"</p>
+                        <div class="mt-6 flex items-center">
+                            <img loading="lazy" width="48" height="48" class="h-12 w-12 rounded-full object-cover" src="https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Photo of Emily S.">
+                            <div class="ml-4">
+                                <p class="font-bold text-gray-800">Emily S.</p>
+                                <p class="text-sm text-gray-500">London, UK</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What's Inside & Bonus Section -->
+        <section class="py-20 sm:py-28 bg-gray-900">
+            <div class="container mx-auto max-w-6xl px-6" data-aos="fade-up">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white">You will have access to a <span class="text-teal-400">complete and organized members' area</span></h2>
+                    <p class="mt-4 text-lg text-gray-300">All material is available on a quick-access portal for you to consult whenever and wherever you want.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 mb-16">
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <svg class="h-8 w-8 text-teal-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                        <h3 class="font-semibold text-white text-sm">Central Reference Guide</h3>
+                    </div>
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <svg class="h-8 w-8 text-teal-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>
+                        <h3 class="font-semibold text-white text-sm">Visual Demonstrations</h3>
+                    </div>
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <svg class="h-8 w-8 text-teal-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z" /></svg>
+                        <h3 class="font-semibold text-white text-sm">Relaxation Sessions</h3>
+                    </div>
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <svg class="h-8 w-8 text-teal-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                        <h3 class="font-semibold text-white text-sm">Quick Action Tools</h3>
+                    </div>
+                </div>
+
+                <div class="text-center mt-20 mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white">And by securing your access today, you also get <span class="text-yellow-400">10 exclusive bonuses</span>:</h2>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 sm:gap-6">
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <p class="text-xs text-yellow-400 font-bold mb-1">BONUS 1</p>
+                        <svg class="h-8 w-8 text-yellow-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" /></svg>
+                        <h3 class="font-semibold text-white text-sm">Sleep Hygiene Guide</h3>
+                    </div>
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <p class="text-xs text-yellow-400 font-bold mb-1">BONUS 2</p>
+                        <svg class="h-8 w-8 text-yellow-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z" /></svg>
+                        <h3 class="font-semibold text-white text-sm">Relaxing Playlists</h3>
+                    </div>
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <p class="text-xs text-yellow-400 font-bold mb-1">BONUS 3</p>
+                        <svg class="h-8 w-8 text-yellow-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" /></svg>
+                        <h3 class="font-semibold text-white text-sm">Trigger Journal</h3>
+                    </div>
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <p class="text-xs text-yellow-400 font-bold mb-1">BONUS 4</p>
+                        <svg class="h-8 w-8 text-yellow-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>
+                        <h3 class="font-semibold text-white text-sm">Breathing Masterclass</h3>
+                    </div>
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <p class="text-xs text-yellow-400 font-bold mb-1">BONUS 5</p>
+                        <svg class="h-8 w-8 text-yellow-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" /></svg>
+                        <h3 class="font-semibold text-white text-sm">Nutrition & Anxiety Guide</h3>
+                    </div>
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <p class="text-xs text-yellow-400 font-bold mb-1">BONUS 6</p>
+                        <svg class="h-8 w-8 text-yellow-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+                        <h3 class="font-semibold text-white text-sm">7-Day Mindfulness Challenge</h3>
+                    </div>
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <p class="text-xs text-yellow-400 font-bold mb-1">BONUS 7</p>
+                        <svg class="h-8 w-8 text-yellow-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" /><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        <h3 class="font-semibold text-white text-sm">Affirmation Audios</h3>
+                    </div>
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <p class="text-xs text-yellow-400 font-bold mb-1">BONUS 8</p>
+                        <svg class="h-8 w-8 text-yellow-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 3v2c0 1.121-.38 2.14-1.037 2.966-.657.825-1.583 1.4-2.632 1.673C16.33 9.89 15.22 10 14 10c-1.22 0-2.33-.11-3.331-.361-.657-.162-1.25-.4-1.789-.71C8.24 8.618 7.82 8.13 7.5 7.5c-.32-.63-.5-1.34-.5-2.1V3m14 0H7m14 0a2 2 0 012 2v2c0 1.121-.38 2.14-1.037 2.966-.657.825-1.583 1.4-2.632 1.673C16.33 9.89 15.22 10 14 10c-1.22 0-2.33-.11-3.331-.361-1.049-.273-1.975-.848-2.632-1.673C7.38 7.14 7 6.121 7 5V5a2 2 0 012-2h10a2 2 0 012 2z" /></svg>
+                        <h3 class="font-semibold text-white text-sm">Calming Teas Guide</h3>
+                    </div>
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <p class="text-xs text-yellow-400 font-bold mb-1">BONUS 9</p>
+                        <svg class="h-8 w-8 text-yellow-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+                        <h3 class="font-semibold text-white text-sm">Exclusive Community</h3>
+                    </div>
+                    <div class="bonus-card p-4 rounded-lg flex flex-col items-center justify-center text-center aspect-square">
+                        <p class="text-xs text-yellow-400 font-bold mb-1">BONUS 10</p>
+                        <svg class="h-8 w-8 text-yellow-400 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" /></svg>
+                        <h3 class="font-semibold text-white text-sm">Anti-Procrastination Checklist</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Offer Section -->
+        <section id="oferta" class="py-20 sm:py-28 bg-slate-50">
+            <div class="container mx-auto max-w-6xl px-6">
+                <div class="text-center mb-10" data-aos="fade-up">
+                    <h2 class="text-2xl font-semibold text-gray-800">To maintain the quality of our support, we can only offer <strong class="text-teal-600">2,000 spots</strong>.</h2>
+                </div>
+                <div class="max-w-2xl mx-auto mb-12" data-aos="fade-up">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-sm font-medium text-gray-600">Spots Filled</span>
+                        <span class="text-sm font-medium text-red-600 transition-opacity duration-300">Remaining spots: <strong id="remaining-access">977</strong></span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-4">
+                        <div class="bg-red-500 h-4 rounded-full" style="width: 51.15%;"></div>
+                    </div>
+                </div>
+
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Choose the Perfect Plan for You</h2>
+                    <p class="mt-3 text-lg text-gray-600">Lifetime access with a one-time payment.</p>
+                    <img loading="lazy" width="768" height="512" src="https://i.postimg.cc/85mKBCnR/Design-sem-nome-29.png" alt="Anxiety SOS course content mockup" class="mx-auto mt-12 rounded-2xl shadow-xl w-full max-w-lg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/f1f5f9/475569?text=Image+Preview';">
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <!-- Essential Plan -->
+                    <div class="bg-white rounded-2xl p-8 border border-gray-200 shadow-lg h-full flex flex-col" data-aos="fade-right" data-aos-delay="200">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Essential Plan</h3>
+                        <ul class="space-y-3 text-gray-600 mb-6 flex-grow">
+                             <li class="flex items-center">
+                                 <svg class="h-5 w-5 text-teal-500 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                 <span>Limited access.</span>
+                             </li>
+                            <li class="flex items-center">
+                                <svg class="h-5 w-5 text-teal-500 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span>Access to 2 quick action tools</span>
+                            </li>
+                             <li class="flex items-center">
+                                <svg class="h-5 w-5 text-teal-500 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                <span>30-Day Money-Back Guarantee</span>
+                            </li>
+                        </ul>
+                        <div class="text-4xl font-extrabold text-gray-900 my-6">$10</div>
+                        <a href="#" class="w-full mt-auto text-center border-2 border-teal-500 text-teal-600 font-bold text-lg py-4 px-8 rounded-xl transition-colors duration-300 hover:bg-teal-500 hover:text-white">
+                            Choose Essential Plan
+                        </a>
+                    </div>
+
+                    <!-- Complete Plan -->
+                    <div class="highlighted-offer bg-slate-50 rounded-2xl p-8 border-2 h-full flex flex-col relative transform md:scale-110" data-aos="fade-left" data-aos-delay="200">
+                        <span class="absolute top-0 -translate-y-1/2 bg-yellow-400 text-gray-900 text-sm font-bold px-5 py-1.5 rounded-full right-8 shadow-lg">MOST POPULAR</span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Complete Plan</h3>
+                        <p class="text-gray-600 mb-6">Full access to the Anxiety SOS Toolkit and all bonuses.</p>
+                        <div class="flex items-center justify-center gap-x-4 mb-6">
+                            <span class="text-2xl text-gray-500 line-through">$57.90</span>
+                            <span class="text-4xl font-extrabold text-gray-900">$14.75</span>
+                        </div>
+                        <div class="flex-grow">
+                            <p class="font-semibold text-gray-800 text-left mb-3">What's included:</p>
+                            <ul class="space-y-3 text-gray-600 mb-6 text-left">
+                                <li class="flex items-start">
+                                    <svg class="h-5 w-5 text-teal-500 mr-3 flex-shrink-0 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                    <span>Full access to all <strong class="text-gray-700">4 Modules</strong></span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="h-5 w-5 text-teal-500 mr-3 flex-shrink-0 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                    <span>All <strong class="text-gray-700">Quick Action Tools</strong></span>
+                                </li>
+                                 <li class="flex items-start">
+                                     <svg class="h-5 w-5 text-teal-500 mr-3 flex-shrink-0 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                     <span>Access to the full <strong class="text-gray-700">Members' Area</strong></span>
+                                 </li>
+                                <li class="flex items-start">
+                                     <svg class="h-5 w-5 text-teal-500 mr-3 flex-shrink-0 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                     <span>30-Day Money-Back Guarantee</span>
+                                 </li>
+                            </ul>
+                            <p class="font-semibold text-gray-800 text-left mb-3 mt-6">And all 10 Exclusive Bonuses:</p>
+                             <ul class="space-y-3 text-gray-600 mb-8 text-left text-sm">
+                                <li class="flex items-start">
+                                    <svg class="h-5 w-5 text-yellow-500 mr-3 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                    <span><strong class="text-gray-700">Sleep Hygiene Guide:</strong> Master the art of restful sleep to reduce anxiety.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="h-5 w-5 text-yellow-500 mr-3 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                    <span><strong class="text-gray-700">Relaxing Playlists:</strong> Curated soundscapes to instantly calm your mind.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="h-5 w-5 text-yellow-500 mr-3 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                    <span><strong class="text-gray-700">Trigger Journal:</strong> A printable journal to identify and understand your anxiety triggers.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="h-5 w-5 text-yellow-500 mr-3 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                    <span><strong class="text-gray-700">Breathing Masterclass:</strong> Video guide to powerful breathing techniques.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="h-5 w-5 text-yellow-500 mr-3 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                    <span><strong class="text-gray-700">Nutrition & Anxiety Guide:</strong> Learn how food affects your mood.</span>
+                                </li>
+                                 <li class="flex items-start">
+                                    <svg class="h-5 w-5 text-yellow-500 mr-3 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                    <span><strong class="text-gray-700">7-Day Mindfulness Challenge:</strong> Build a life-changing habit, one day at a time.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="h-5 w-5 text-yellow-500 mr-3 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                    <span><strong class="text-gray-700">Affirmation Audios:</strong> Positive audio tracks to rewire your thinking.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="h-5 w-5 text-yellow-500 mr-3 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                    <span><strong class="text-gray-700">Calming Teas Guide:</strong> Discover natural herbs to soothe your nerves.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="h-5 w-5 text-yellow-500 mr-3 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                    <span><strong class="text-gray-700">Exclusive Community:</strong> Connect with others in a private support group.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="h-5 w-5 text-yellow-500 mr-3 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                    <span><strong class="text-gray-700">Anti-Procrastination Checklist:</strong> A tool to overcome anxiety-driven procrastination.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="#" class="cta-button pulsing-button w-full text-center bg-green-400 text-gray-900 font-bold text-lg py-4 px-8 rounded-xl shadow-lg mt-auto">
+                            I Want the Complete Plan!
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Guarantee Section -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto max-w-4xl px-6 flex flex-col md:flex-row items-center gap-10 text-center md:text-left" data-aos="fade-up">
+                <div class="flex-shrink-0">
+                    <img loading="lazy" width="192" height="192" src="https://i.postimg.cc/FKnsW3Hh/pngtree-30-day-money-back-guarantee-badge-png-image-6144168.png" alt="30-Day Money-Back Guarantee Badge" class="w-40 h-40 md:w-48 md:h-48" onerror="this.onerror=null;this.src='https://placehold.co/192x192/ffffff/475569?text=Guarantee';">
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-900">Our Unconditional 30-Day "Peace of Mind" Guarantee</h2>
+                    <p class="mt-4 text-lg text-gray-600">We are so confident that the 'Anxiety SOS' toolkit will provide you with the relief and control you're looking for that we're giving you a full 30 days to experience it, completely risk-free. Dive into all the modules, use the quick-action tools, and feel the difference for yourself.</p>
+                    <p class="mt-4 text-lg text-gray-600">If, for any reason whatsoever, you don't feel calmer, more in control, and equipped to handle anxiety, simply send us a single email within 30 days of your purchase. We will promptly refund 100% of your investment. No hoops to jump through, no questions asked. The risk is entirely on us. You have nothing to lose except the weight of anxiety.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="py-20 sm:py-28 bg-slate-50">
+            <div class="container mx-auto max-w-4xl px-6" data-aos="fade-up">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Frequently Asked Questions</h2>
+                </div>
+                <div class="space-y-4" id="faq-container">
+                    <!-- FAQ items will be generated by JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto max-w-5xl px-6 text-center">
+            <h3 class="text-xl font-bold">Anxiety SOS</h3>
+            <p class="mt-4 text-sm text-gray-400 max-w-3xl mx-auto">
+                <strong>DISCLAIMER:</strong> This product is an educational and self-help resource. It does not replace the diagnosis, advice, or treatment of a qualified healthcare professional. If you believe you may have an anxiety disorder or are in crisis, please seek professional help.
+            </p>
+            <p class="mt-8 text-xs text-gray-500">
+                &copy; 2025 Anxiety SOS. All rights reserved.
+            </p>
+        </div>
+    </footer>
+    
+    <!-- Sales Notification Popup -->
+    <div id="sales-notification" class="fixed bottom-5 left-5 bg-white p-4 rounded-xl shadow-lg border border-gray-200 flex items-center space-x-4 transform translate-y-24 opacity-0 z-50">
+        <!-- Content will be injected by JS -->
+    </div>
+
+
+    <!-- AOS (Animate on Scroll) JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initialize AOS
+            AOS.init({
+                duration: 800,
+                once: true,
+            });
+
+            // FAQ Accordion
+            const faqData = [
+                {
+                    question: "How will I receive access to the product?",
+                    answer: "Access is immediate after payment confirmation. You will receive an email with all the instructions to access our exclusive members' area, where all the content will be organized and available for you to access whenever and wherever you want."
+                },
+                {
+                    question: "Does this replace therapy with a psychologist?",
+                    answer: "No. This product is a self-help tool and an educational 'first aid' resource. It is an excellent supplement, but it does not replace the diagnosis and follow-up of a qualified professional. In fact, we have an entire module that guides you on when to seek professional help."
+                },
+                {
+                    question: "Do I need prior knowledge of psychology?",
+                    answer: "Not at all. The guide was written in simple, clear, and direct language. The focus is on the practical application of the techniques by anyone."
+                },
+                {
+                    question: "What if it doesn't work for me?",
+                    answer: "You have a 30-day unconditional guarantee. If you are not satisfied for any reason, just contact us and we will fully refund your investment, no hassle."
+                }
+            ];
+
+            const faqContainer = document.getElementById('faq-container');
+            if (faqContainer) {
+                faqData.forEach((item) => {
+                    const faqItem = document.createElement('div');
+                    faqItem.className = 'bg-white border border-gray-200 rounded-xl overflow-hidden';
+                    
+                    faqItem.innerHTML = `
+                        <button class="w-full text-left p-5 flex justify-between items-center focus:outline-none">
+                            <span class="text-lg font-semibold text-gray-800">${item.question}</span>
+                            <svg class="w-6 h-6 transform transition-transform duration-300 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                            <div class="p-5 pt-0 text-gray-600">
+                                <p>${item.answer}</p>
+                            </div>
+                        </div>
+                    `;
+                    faqContainer.appendChild(faqItem);
+                });
+
+                faqContainer.addEventListener('click', (e) => {
+                    const button = e.target.closest('button');
+                    if (button) {
+                        const content = button.nextElementSibling;
+                        const icon = button.querySelector('svg');
+                        const isExpanded = content.style.maxHeight && content.style.maxHeight !== '0px';
+
+                        document.querySelectorAll('#faq-container .max-h-0').forEach(el => {
+                            if (el !== content) {
+                               el.style.maxHeight = '0px';
+                               el.previousElementSibling.querySelector('svg').style.transform = 'rotate(0deg)';
+                            }
+                        });
+
+                        if (isExpanded) {
+                            content.style.maxHeight = '0px';
+                            icon.style.transform = 'rotate(0deg)';
+                        } else {
+                            content.style.maxHeight = content.scrollHeight + 'px';
+                            icon.style.transform = 'rotate(180deg)';
+                        }
+                    }
+                });
+            }
+
+            // Scarcity bar animation
+            const remainingAccessEl = document.getElementById('remaining-access');
+            if (remainingAccessEl) {
+                let remaining = 977;
+                const parentSpan = remainingAccessEl.parentElement;
+
+                const updateAccess = () => {
+                    if (remaining > 850) { 
+                        remaining--;
+                        remainingAccessEl.innerText = remaining;
+
+                        parentSpan.classList.add('opacity-50');
+                        setTimeout(() => {
+                            parentSpan.classList.remove('opacity-50');
+                        }, 250);
+                    }
+                    
+                    const randomInterval = Math.floor(Math.random() * 4000) + 3000; 
+                    setTimeout(updateAccess, randomInterval);
+                };
+
+                setTimeout(updateAccess, 3500);
+            }
+            
+            // Sales Notification & Viewer Count Logic
+            const notificationEl = document.getElementById('sales-notification');
+            const viewerCountEl = document.getElementById('viewer-count-text');
+            
+            const salesData = [
+                { name: 'A. M.', location: 'New York, USA' },
+                { name: 'C. B.', location: 'London, UK' },
+                { name: 'B. C.', location: 'Sydney, AU' },
+                { name: 'I. R.', location: 'Toronto, CA' },
+                { name: 'D. S.', location: 'Dublin, IE' },
+                { name: 'M. W.', location: 'Auckland, NZ' }
+            ];
+
+            function showRandomNotification() {
+                const randomSale = salesData[Math.floor(Math.random() * salesData.length)];
+                
+                notificationEl.innerHTML = `
+                    <div class="flex-shrink-0">
+                        <svg class="h-6 w-6 text-teal-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6-10a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-sm text-gray-800">${randomSale.name} from ${randomSale.location}</p>
+                        <p class="text-sm text-gray-600">Just purchased the Complete Plan!</p>
+                    </div>
+                `;
+
+                notificationEl.classList.remove('translate-y-24', 'opacity-0');
+
+                setTimeout(() => {
+                    notificationEl.classList.add('translate-y-24', 'opacity-0');
+                }, 5000);
+            }
+
+            setTimeout(() => {
+                showRandomNotification(); 
+                setInterval(showRandomNotification, Math.floor(Math.random() * 10000) + 8000); 
+            }, 40000);
+
+            if(viewerCountEl) {
+                let viewerCount = 200;
+                setInterval(() => {
+                    viewerCount += 3;
+                    viewerCountEl.textContent = `${viewerCount} people watching now`;
+                }, Math.floor(Math.random() * 3000) + 2000); 
+            }
+        });
+    </script>
+</body>
+</html>
